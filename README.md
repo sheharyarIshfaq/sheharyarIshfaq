@@ -1,7 +1,6 @@
 <a href="https://www.linkedin.com/in/sheharyar-ishfaq"><img src="assets/banner-agent-trace.svg" width="100%" alt="Sheharyar. Software engineer working on AI systems. MSc Computer Science at Sorbonne Université, previously Lead Software Engineer at Mavera."></a>
 
 <p align="center">
-  <b>Open to a 6-month end-of-studies internship in Paris, starting February 2027.</b><br>
   <a href="https://sheharyarishfaq.com">sheharyarishfaq.com</a> ·
   <a href="https://www.linkedin.com/in/sheharyar-ishfaq">LinkedIn</a> ·
   <a href="https://medium.com/@sheharyarishfaq">Medium</a>
